@@ -12,6 +12,8 @@ Structure the data, and allow access. Make the minutes of the council meetings f
 
 Giving access to structured data means you can query it in any way you can think of. Using the API would allow for customised dashboards showing information relevant to you. Make all this information available quickly, both for the public and for internal use. Display it in a way that makes access easy whether from mobile or desktop.
 
+The initial phase of this is already live at [corkcounciltracker.ie](https://corkcounciltracker.ie)
+
 ## Benefits
 
 - Council activity is presented in an accessible format, and open to all
